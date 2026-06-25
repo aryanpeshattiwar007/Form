@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        .wholepage {
+            width: 35%;
+            margin: auto;
+            background-color: lightgray;
+            padding: 5px;
+            padding-bottom: 50px;
+        }
+
+        .req {
+            text-align: right;
+        }
+
+        .container {
+            display: flex;
+            background-color: white;
+            justify-content: left;
+            border-top: 3px solid #7f9c16;
+        }
+
+        .left {
+            width: 200px;
+            height: 630px;
+        }
+
+        .l1 h4 {
+            background-color: #7f9c16;
+            display: block;
+            border-top: 1.5px;
+        }
+
+        .l2 h4 {
+            background-color: #7f9c16;
+            display: block;
+        }
+
+        .l3 h4 {
+            background-color: #7f9c16;
+            display: block;
+        }
+
+        .l4 h4 {
+            background-color: #7f9c16;
+            display: block;
+        }
+
+        .l1 {
+            text-align: right;
+            padding-right: 2px;
+            width: 200px;
+            height: 265px;
+            border-bottom: 1px dotted black;
+        }
+
+        .l2 {
+            text-align: right;
+            height: 260px;
+            margin-bottom: 20px;
+            border-bottom: 1px dotted black;
+        }
+
+        .l3 {
+            text-align: right;
+            height: 180px;
+            margin-bottom: 16px;
+            border-bottom: 1px dotted black;
+        }
+
+        .l4 {
+            text-align: right;
+            height: 146px;
+            border-bottom: 1px dotted black;
+        }
+
+        .right {
+            border-left: 2px solid lightslategray;
+        }
+
+        .r1 {
+            text-align: left;
+            padding-top: 50px;
+            padding-left: 5px;
+            display: block;
+            text-indent: 2px;
+            margin-top: 10px;
+            padding-bottom: 7px;
+            margin-bottom: 1px;
+            border-bottom: 1px dotted black;
+        }
+
+        .r2 {
+            text-align: left;
+            padding-top: 35px;
+            padding-left: 5px;
+            display: block;
+            border-bottom: 1px dotted black;
+            margin-bottom: 6px;
+            margin-top: 30px;
+            height: 216px;
+        }
+
+        .r3 {
+            text-align: left;
+            padding-top: 50px;
+            padding-bottom: 12px;
+            padding-left: 5px;
+            display: block;
+            border-bottom: 1px dotted black;
+            height: 134px;
+            margin-bottom: 5px;
+            margin-top: 0.8px;
+        }
+
+        .r4 {
+            text-align: left;
+            padding-top: 16px;
+            padding-bottom: 12px;
+            padding-left: 5px;
+            border-bottom: 1px dotted black;
+            display: block;
+        }
+
+        .footer {
+            text-align: center;
+            height: 0.1px;
+            padding-top: 15px;
+            padding-left: 0px;
+        }
+
+        span {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wholepage">
+        <div class="req">
+            <label for="text" style="text-align: right;"><span>*</span>required fields</label>
+        </div>
+        <div class="container">
+            <div class="left">
+                <div class="l1">
+                    <h4>Get Started with monster</h4>
+                    <label><span>*</span>Email address:</label><br><br>
+                    <label><span>*</span>First name:</label><br><br>
+                    <label>Last name:</label><br><br>
+                    <label><span>*</span>Desired username:</label><br><br>
+                    <label><span>*</span>Choose a password:</label><br><br>
+                    <label><span>*</span>Re-enter password:</label>
+                </div>
+                <div class="l2">
+                    <h4>Personal Details</h4>
+                    <label><span>*</span>Current location:</label><br><br>
+                    <label>Mobile number:</label><br><br><br>
+                    <label>Phone number:</label><br><br>
+                    <label>Preferred job location:</label><br><br>
+                    <label><span>*</span>Nationality:</label><br><br>
+                    <label><span>*</span>Gender:</label>
+                </div>
+                <div class="l3">
+                    <h4>Professional Details</h4>
+                    <label><span>*</span>Total experience:</label><br><br>
+                    <label><span>*</span>Current / Preferred industry:</label><br><br>
+                    <label><span>*</span>Function:</label><br><br>
+                    <label>Key Skills</label>
+                </div>
+                <div class="l4">
+                    <h4>Email Subscription</h4>
+                </div>
+            </div>
+            <div class="right">
+                <div class="r1">
+                    <input type="text"><br><br>
+                    <input type="text"><br><br>
+                    <input type="text"><br><br>
+                    <input type="text"><br><br>
+                    <input type="password"><br><br>
+                    <input type="password">
+                </div>
+                <div class="r2">
+                    <input type="text"><br><br>
+                    <input placeholder="91-" type="tel"><br><br>
+                    <div class="phone">
+                        <input type="tel" readonly style="height: 10px; width: 50px;" value="91-">
+                        <span style="color: black;">-</span>
+                        <input type="tel" style="height: 10px; width: 50px;">
+                        <span style="color: black;">-</span>
+                        <input type="tel" style="height: 10px; width: 80px;">
+                    </div><br>
+                    <input type="text"><br><br>
+                    <input type="text"><br><br>
+                    <input type="radio" name="gen"><text>Male</text>
+                    <input type="radio" name="gen"><text>Female</text>
+                </div>
+                <div class="r3">
+                    <div class="experienc">
+                        <input type="number" style="height: 10px; width: 50px;">
+                        <span style="color: black;">Years</span>
+                        <input type="number" style="height: 10px; width: 50px;">
+                        <span style="color: black;">Months</span>
+                    </div><br>
+                    <select>
+                        <option>Any</option>
+                        <option>Automotive/ Anallaries</option>
+                        <option>Banking/ Financial Services</option>
+                        <option>Bio Technology & Life Sciences</option>
+                        <option>Chemicals/ Plastic/ Rubber</option>
+                        <option>Construction</option>
+                        <option>Consumer Goods/ FMCG</option>
+                    </select><br><br>
+                    <select>
+                        <option>Admin/ Secretarial</option>
+                        <option>Customer Service/ Call Center/ BPO</option>
+                        <option>Banking/ Financial Services</option>
+                        <option>Finance & Accounts</option>
+                        <option>Human Resources</option>
+                        <option>IT</option>
+                        <option>Legal</option>
+                        <option>Marketing & Communications</option>
+                        <option>Purchase/ Logistics/ Supply Chain</option>
+                        <option>Sales/ Business Development</option>
+                        <option><b>Industry Specific Functions</b></option>
+                        <option>Advertising/ Entertainment/ Media</option>
+                        <option>Banking, Insurance & Financial Services</option>
+                    </select><br><br>
+                    <input type="text">
+                </div>
+                <div class="r4">
+                    <b>Emails you would like to receive</b><br><br><input type="checkbox">
+                    <text>Monster products & newsletters</text>
+                    <br><br><input type="checkbox"><text>Offers & Promotions from leading Companies</text>
+                    <br><br><input type="checkbox"><text>Receive matching jobs through SMS</text>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <button style="background-color: orange; width: 75px; height: 25px; " value="submit">submit</button>
+        </div>
+    </div>
+</body>
+
+</html>
